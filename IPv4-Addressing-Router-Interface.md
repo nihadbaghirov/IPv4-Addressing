@@ -17,7 +17,7 @@ At the end of the lab, the three networks were able to communicate through one C
 
 ## Network Topology
 
-![Lab screenshot](images/day-08/topology.jpeg)
+![Lab screenshot](topology.jpeg)
 
 <p align="center">
 Initial topology showing one Cisco 2911 router connecting three separate IPv4 networks.
@@ -108,7 +108,7 @@ Gateway
 
 # Step 1 — Configure the Router Hostname
 
-![Router hostname and initial interface status](images/day-08/01-router-hostname-and-interface-baseline.jpeg)
+![Router hostname and initial interface status](01-router-hostname-and-interface-baseline.jpeg)
 
 The first task was placing the router into Global Configuration Mode and assigning the hostname.
 
@@ -126,7 +126,7 @@ Changing the hostname makes device identification significantly easier during la
 
 # Step 2 — Verify Router Interfaces
 
-![Initial router interface status](images/day-08/01-router-hostname-and-interface-baseline.jpeg)
+![Initial router interface status](01-router-hostname-and-interface-baseline.jpeg)
 
 Before configuring interfaces, I verified their current status using:
 
@@ -145,7 +145,7 @@ This establishes the router's baseline before configuration.
 
 # Step 3 — Configure Router Interface IP Addresses
 
-![Router interface IPv4 configuration and verification](images/day-08/02-router-interface-ip-configuration-and-verification.jpeg)
+![Router interface IPv4 configuration and verification](02-router-interface-ip-configuration-and-verification.jpeg)
 
 Each GigabitEthernet interface was configured with the correct IPv4 address.
 
@@ -182,7 +182,7 @@ After enabling each interface the router immediately reported that the interface
 
 # Step 4 — Verify Interface Status
 
-![Router interface IPv4 configuration and verification](images/day-08/02-router-interface-ip-configuration-and-verification.jpeg)
+![Router interface IPv4 configuration and verification](02-router-interface-ip-configuration-and-verification.jpeg)
 
 After configuration I verified all interfaces again.
 
@@ -208,7 +208,7 @@ confirming proper Layer 1 and Layer 2 connectivity.
 
 # Step 5 — Save the Configuration
 
-![Lab screenshot](images/day-08/03-save-router-configuration.jpeg)
+![Lab screenshot](03-save-router-configuration.jpeg)
 
 After verifying the configuration I saved it to NVRAM.
 
@@ -226,7 +226,7 @@ This ensures the router retains its configuration after a reboot.
 
 ## PC1
 
-![PC1 IPv4 settings and default-gateway ping](images/day-08/04-pc1-ip-configuration-and-gateway-ping.jpeg)
+![PC1 IPv4 settings and default-gateway ping](04-pc1-ip-configuration-and-gateway-ping.jpeg)
 
 Configured
 
@@ -250,7 +250,7 @@ Connectivity to its default gateway was successfully verified.
 
 ## PC2
 
-![PC2 IPv4 settings and default-gateway ping](images/day-08/05-pc2-ip-configuration-and-gateway-ping.jpeg)
+![PC2 IPv4 settings and default-gateway ping](05-pc2-ip-configuration-and-gateway-ping.jpeg)
 
 Configured
 
@@ -274,7 +274,7 @@ Gateway connectivity was confirmed using ICMP Ping.
 
 ## PC3
 
-![PC3 IPv4 settings and default-gateway ping](images/day-08/06-pc3-ip-configuration-and-gateway-ping.jpeg)
+![PC3 IPv4 settings and default-gateway ping](06-pc3-ip-configuration-and-gateway-ping.jpeg)
 
 Configured
 
@@ -300,7 +300,7 @@ Connectivity to the router was verified successfully.
 
 ## PC1 → PC2
 
-![PC1 to PC2 connectivity test](images/day-08/07-pc1-to-pc2-connectivity-test.jpeg)
+![PC1 to PC2 connectivity test](07-pc1-to-pc2-connectivity-test.jpeg)
 
 PC1 successfully communicated with PC2 across different subnets.
 
@@ -308,7 +308,7 @@ PC1 successfully communicated with PC2 across different subnets.
 
 ## PC1 → PC3
 
-![PC1 to PC3 connectivity test](images/day-08/08-pc1-to-pc3-connectivity-test.jpeg)
+![PC1 to PC3 connectivity test](08-pc1-to-pc3-connectivity-test.jpeg)
 
 PC1 successfully communicated with PC3, confirming routing functionality across all three networks.
 
